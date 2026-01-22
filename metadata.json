@@ -1,0 +1,6 @@
+
+{
+  "name": "CertiSmart AI",
+  "description": "An intelligent certificate generator that uses AI to detect placement positions and batch-processes student names from CSV files.",
+  "requestFramePermissions": []
+}
